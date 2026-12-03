@@ -1,0 +1,6 @@
+ref/
+tests/out/
+__pycache__/
+.pytest_cache/
+*.pyc
+config/printer.cfg
