@@ -14,7 +14,7 @@ data = {'ext': 205.4, 'bed': 60.2, 'bed_target': 60., 'fan': 1.0,
         'flow': .95, 'progress': .6, 'message': 'Printing benchy hull',
         'print_state': 'printing', 'total_duration': 3725.,
         'estimate': 7932.}
-for rot in (270, 0):
+for rot in (270, 0, 180, 90):
     c = RotatedCanvas(font, rot)
     lay = ScreenLayout()
     frames = []
